@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T11:14:44.906Z",
+  "generatedAt": "2026-11-29T11:14:53.343Z",
   "values": {
     "ibovespa": {
       "value": 176573,
@@ -14,9 +14,9 @@
       "source": "Yahoo Finance"
     },
     "bitcoin": {
-      "value": 59198,
-      "change": -3.8461767982362076,
-      "date": "2026-11-28T11:14:03.000Z",
+      "value": 58651,
+      "change": -0.959342168370724,
+      "date": "2026-11-29T11:14:17.000Z",
       "source": "CoinGecko"
     },
     "selic": null
