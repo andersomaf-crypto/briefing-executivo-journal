@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T11:15:35.820Z",
+  "generatedAt": "2026-12-07T11:29:34.021Z",
   "values": {
     "ibovespa": {
       "value": 170285,
@@ -8,15 +8,15 @@
       "source": "Yahoo Finance"
     },
     "dolar": {
-      "value": 5.6585001945495605,
-      "change": 1.2580097539913844,
-      "date": "2026-12-04T00:00:00.000Z",
+      "value": 5.699699878692627,
+      "change": 0.7281025488476822,
+      "date": "2026-12-07T11:16:31.000Z",
       "source": "Yahoo Finance"
     },
     "bitcoin": {
-      "value": 45057,
-      "change": 2.2346425190364556,
-      "date": "2026-12-06T11:15:17.000Z",
+      "value": 47703,
+      "change": 5.85640777736691,
+      "date": "2026-12-07T11:28:31.000Z",
       "source": "CoinGecko"
     },
     "selic": null
