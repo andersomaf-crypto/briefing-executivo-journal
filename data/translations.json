@@ -1,5 +1,13 @@
 {
   "entries": {
+    "587bf56d53f4a3298216d3691b58adcd3053513088b64998364621b355ef4cc5": {
+      "text": "Bram Cohen estima que seu design poderia reduzir o tamanho da assinatura de 5.777 para 3.429 bytes sem aumentar o custo da assinatura ou da verificação.",
+      "at": "2026-12-08T11:25:27.212Z"
+    },
+    "c86f24e8a670f7a9e2d580e62b5d462ebb83043eb7681df8dbfe9a3fdaf7aa3d": {
+      "text": "Criador do BitTorrent propõe assinaturas de Bitcoin pós-quânticas 41% menores",
+      "at": "2026-12-08T11:25:26.298Z"
+    },
     "3f9df891ee1937de6cfe642bc4985e579165903715c78d0ab429be56e17ee62a": {
       "text": "O preço do BTC se recupera 19% da mínima de US$ 40,8 mil: três coisas a saber sobre o Bitcoin esta semana",
       "at": "2026-12-07T11:29:35.640Z"
@@ -361,5 +369,5 @@
       "at": "2026-11-18T12:33:34.811Z"
     }
   },
-  "updatedAt": "2026-12-07T11:29:37.826Z"
+  "updatedAt": "2026-12-08T11:25:27.212Z"
 }
