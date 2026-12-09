@@ -1,5 +1,13 @@
 {
   "entries": {
+    "2b46c665497d0b905af74e214023d8b0123ac884d6aaea13301bc40cf7444533": {
+      "text": "Nicholas Gregory, veterano do Bitcoin, acredita que as instituições poderiam colocar na lista negra os Bitcoins roubados por computadores quânticos por meio de uma infraestrutura financeira regulamentada, em vez de buscar um congelamento no nível do protocolo.",
+      "at": "2026-12-09T12:00:43.025Z"
+    },
+    "a6813b48315e67c70b75938b41a32408dc12d6fb9eedc4c5b489a717c0e32280": {
+      "text": "É improvável que as instituições de Bitcoin liderem o congelamento de moedas relacionado à computação quântica, afirma especialista em privacidade",
+      "at": "2026-12-09T12:00:41.768Z"
+    },
     "587bf56d53f4a3298216d3691b58adcd3053513088b64998364621b355ef4cc5": {
       "text": "Bram Cohen estima que seu design poderia reduzir o tamanho da assinatura de 5.777 para 3.429 bytes sem aumentar o custo da assinatura ou da verificação.",
       "at": "2026-12-08T11:25:27.212Z"
@@ -369,5 +377,5 @@
       "at": "2026-11-18T12:33:34.811Z"
     }
   },
-  "updatedAt": "2026-12-08T11:25:27.212Z"
+  "updatedAt": "2026-12-09T12:00:43.025Z"
 }
