@@ -1,23 +1,27 @@
 {
-  "generatedAt": "2026-12-09T12:00:40.546Z",
+  "generatedAt": "2026-12-10T12:00:58.025Z",
   "values": {
-    "ibovespa": null,
+    "ibovespa": {
+      "value": 168112,
+      "change": 0.23013724765391175,
+      "date": "2026-12-09T13:00:00.000Z",
+      "source": "Yahoo Finance"
+    },
     "dolar": {
-      "value": 5.707600116729736,
-      "change": 0.33753473235413667,
-      "date": "2026-12-09T00:00:00.000Z",
+      "value": 5.684199810028076,
+      "change": -0.46404512414031623,
+      "date": "2026-12-10T00:00:00.000Z",
       "source": "Yahoo Finance"
     },
     "bitcoin": {
-      "value": 48580,
-      "change": 1.5942158723242665,
-      "date": "2026-12-09T11:59:17.000Z",
+      "value": 48243,
+      "change": -0.6127106177597681,
+      "date": "2026-12-10T12:00:30.000Z",
       "source": "CoinGecko"
     },
     "selic": null
   },
   "errors": {
-    "ibovespa": "Dado indisponível nesta atualização",
     "selic": "Dado indisponível nesta atualização"
   }
 }
