@@ -1,5 +1,13 @@
 {
   "entries": {
+    "49e4e2dabf3b2b88992ca0493d1e4e0ba0876bc6450016e2f392a3b11286f76f": {
+      "text": "Os desenvolvedores do Bitcoin Core adicionaram o secp256k1 independente à sua proposta de atualização Waystone, tornando-a essencialmente equivalente à proposta Hashtone.",
+      "at": "2026-12-30T22:54:52.831Z"
+    },
+    "5637bb9f918fb84517e84e45ac88b800402c1fdb759b5eb02f5b94a54dd80222": {
+      "text": "\"Consenso aproximado\" à vista, conforme os desenvolvedores do Bitcoin atualizam a proposta inicial de atualização quântica da Waystone",
+      "at": "2026-12-30T22:54:51.849Z"
+    },
     "08aa468a5e6ae4ba101c2c6d93c46d73a2fc1f02a7255c8d2ac78757e561d233": {
       "text": "O incidente ocorreu menos de três semanas após a exchange brasileira ter publicado seu primeiro relatório de prova de reservas, seguindo uma ordem judicial.",
       "at": "2026-12-29T18:10:45.890Z"
@@ -513,5 +521,5 @@
       "at": "2026-11-18T12:33:34.811Z"
     }
   },
-  "updatedAt": "2026-12-29T18:10:45.890Z"
+  "updatedAt": "2026-12-30T22:54:52.831Z"
 }
