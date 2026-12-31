@@ -1,5 +1,17 @@
 {
   "entries": {
+    "b2605d88010cdb68d7a5171573d0a36ef770588242e67432ceaaaeda57f06286": {
+      "text": "O presidente aprovou uma tarifa de 15% sobre as importações de cobre e, segundo relatos, também está considerando grandes ataques militares contra o Irã.",
+      "at": "2026-12-31T17:59:20.702Z"
+    },
+    "bd690d1f8caaa2f7eede1b3c088bc18843fd00d6c734b2ad590c39d830ae8f06": {
+      "text": "\"Massacre do dia de Ano-Novo\": o mercado de títulos entra em colapso, afetando o Bitcoin, enquanto Trump aprova tarifas sobre o cobre e pondera ataques ao Irã",
+      "at": "2026-12-31T17:59:19.916Z"
+    },
+    "110aff2e6633652bd817d614ffc44e50f58cf8dcb8fb5f85003dea4442c5529c": {
+      "text": "O Bitcoin buscou fechar o candle anual acima de um nível psicológico importante, enquanto as ações caíram na última sessão de negociação do ano em Wall Street.",
+      "at": "2026-12-31T17:59:19.173Z"
+    },
     "49e4e2dabf3b2b88992ca0493d1e4e0ba0876bc6450016e2f392a3b11286f76f": {
       "text": "Os desenvolvedores do Bitcoin Core adicionaram o secp256k1 independente à sua proposta de atualização Waystone, tornando-a essencialmente equivalente à proposta Hashtone.",
       "at": "2026-12-30T22:54:52.831Z"
@@ -521,5 +533,5 @@
       "at": "2026-11-18T12:33:34.811Z"
     }
   },
-  "updatedAt": "2026-12-30T22:54:52.831Z"
+  "updatedAt": "2026-12-31T17:59:20.702Z"
 }
